@@ -2,13 +2,13 @@
 pkgname=gxde-dict
 pkgver=1.0.4
 pkgrel=1
-pkgdesc='GXDE Youdao dictionary'
+pkgdesc='GXDE Youdao dictionary (Qt Quick / GXTK7)'
 arch=('x86_64' 'aarch64')
 url="https://github.com/GXDE-OS/gxde-dict"
 license=('GPL-3.0-or-later')
-depends=('dtk2widget-qt6' 'gxde-dtk6core' 'qt6-base' 'qt6-multimedia' 'libx11' 'libxtst'
+depends=('gxtk7' 'qt6-base' 'qt6-declarative' 'qt6-multimedia' 'libx11' 'libxtst'
          'hicolor-icon-theme' 'libgcc' 'libstdc++' 'glibc')
-makedepends=('git' 'cmake' 'ninja' 'pkgconf' 'qt6-tools' 'gxde-dtk6gui' 'libxext')
+makedepends=('git' 'cmake' 'ninja' 'pkgconf' 'qt6-tools' 'libxext')
 provides=("gxde-dict-git=$pkgver")
 conflicts=('gxde-dict-git')
 replaces=('gxde-dict-git')

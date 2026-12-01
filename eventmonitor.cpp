@@ -35,8 +35,12 @@ EventMonitor::EventMonitor(QObject *parent)
 EventMonitor::~EventMonitor()
 {
     requestInterruption();
-    quit();
-    wait();
+    // XRecordEnableContext() blocks without an event loop, so quit() cannot
+    // stop this thread.  Bound the wait to keep application shutdown responsive.
+    if (isRunning() && !wait(500)) {
+        terminate();
+        wait(500);
+    }
 }
 
 void EventMonitor::run()

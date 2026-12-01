@@ -1,7 +1,5 @@
 #!/usr/bin/make -f
 
-export QT_SELECT=5
-
 VERSION ?= $(shell dpkg-parsechangelog -ldebian/changelog -SVersion | awk -F'-' '{print $$1}')
 
 %:
