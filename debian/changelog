@@ -1,4 +1,4 @@
-gxde-dict (2.0.0) UNRELEASED; urgency=medium
+gxde-dict (2.0.1) UNRELEASED; urgency=medium
 
   * 新增支持设置背景图片标签
   * 恢复应用翻译功能
@@ -9,9 +9,9 @@ gxde-dict (2.0.0) UNRELEASED; urgency=medium
   * 修复在 x11 下划词翻译无法正常使用的问题
   * 支持设置程序壁纸
   * feat: 优化界面ui
-  * refactor: use GXTK7 replace dtk2widget-qt6
+  * refactor: use GXTK7 replace dtk2widget-qt6 
 
- -- gfdgd_xi <3025613752@qq.com>  Tue, 01 Dec 2026 13:43:53 +0800
+ -- gfdgd_xi <3025613752@qq.com>  Wed, 02 Dec 2026 21:44:40 +0800
 
 gxde-dict (0.8.1) UNRELEASED; urgency=medium
 

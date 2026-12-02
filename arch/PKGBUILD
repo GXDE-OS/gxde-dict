@@ -1,6 +1,6 @@
 # Maintainer: CharOfString <root@charofstring.cc>
 pkgname=gxde-dict
-pkgver=1.0.4
+pkgver=2.0.1
 pkgrel=1
 pkgdesc='GXDE Youdao dictionary (Qt Quick / GXTK7)'
 arch=('x86_64' 'aarch64')
